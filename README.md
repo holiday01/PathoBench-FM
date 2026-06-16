@@ -132,7 +132,7 @@ If you use this code, please cite:
   author  = {Chiu, Yen-Jung},
   title   = {Pan-Cancer Benchmarking of Pathology Foundation Models for
              Survival Prediction and Drug Resistance Classification},
-  journal = {Biomedical Signal Processing and Control},
+  journal = {},
   year    = {2026},
   note    = {Code: https://github.com/holiday01/PathoBench-FM}
 }
